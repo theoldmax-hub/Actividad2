@@ -1,0 +1,232 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\maksc\\source\\repos\\Actividad2\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{0B47F2D6-5247-40E5-BDE7-BE8359AD1421}|Actividad2\\Actividad2.csproj|C:\\Users\\maksc\\source\\repos\\Actividad2\\actividad2\\logic\\itemabb.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0B47F2D6-5247-40E5-BDE7-BE8359AD1421}|Actividad2\\Actividad2.csproj|solutionrelative:actividad2\\logic\\itemabb.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\maksc\\AppData\\Local\\Temp\\30df712e-34bb-400c-9319-4678e03a72e6_AventuraMercader.zip.2e6\\AventuraMercader\\Logica\\ItemBst.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0B47F2D6-5247-40E5-BDE7-BE8359AD1421}|Actividad2\\Actividad2.csproj|C:\\Users\\maksc\\source\\repos\\Actividad2\\actividad2\\logic\\dialogmtree.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0B47F2D6-5247-40E5-BDE7-BE8359AD1421}|Actividad2\\Actividad2.csproj|solutionrelative:actividad2\\logic\\dialogmtree.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0B47F2D6-5247-40E5-BDE7-BE8359AD1421}|Actividad2\\Actividad2.csproj|C:\\Users\\maksc\\source\\repos\\Actividad2\\actividad2\\logic\\dialoguesession.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0B47F2D6-5247-40E5-BDE7-BE8359AD1421}|Actividad2\\Actividad2.csproj|solutionrelative:actividad2\\logic\\dialoguesession.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0B47F2D6-5247-40E5-BDE7-BE8359AD1421}|Actividad2\\Actividad2.csproj|C:\\Users\\maksc\\source\\repos\\Actividad2\\actividad2\\logic\\item.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0B47F2D6-5247-40E5-BDE7-BE8359AD1421}|Actividad2\\Actividad2.csproj|solutionrelative:actividad2\\logic\\item.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\maksc\\AppData\\Local\\Temp\\2dd7157d-7e01-43c9-865a-1a91069c54c7_AventuraMercader.zip.4c7\\AventuraMercader\\Logica\\Item.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\maksc\\AppData\\Local\\Temp\\cb60b412-eb17-42f5-8123-41fc2bcd6b88_AventuraMercader.zip.b88\\AventuraMercader\\Logica\\DialogueSession.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0B47F2D6-5247-40E5-BDE7-BE8359AD1421}|Actividad2\\Actividad2.csproj|C:\\Users\\maksc\\source\\repos\\Actividad2\\actividad2\\logic\\dialoguenode.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0B47F2D6-5247-40E5-BDE7-BE8359AD1421}|Actividad2\\Actividad2.csproj|solutionrelative:actividad2\\logic\\dialoguenode.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\maksc\\AppData\\Local\\Temp\\a55dd7bd-8533-4ec3-a64b-a717c990ff0e_AventuraMercader.zip.f0e\\AventuraMercader\\Logica\\DialogueTree.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\maksc\\AppData\\Local\\Temp\\7580ff75-21d0-4c0a-96ab-b08ab8c339c9_AventuraMercader.zip.9c9\\AventuraMercader\\Logica\\DialogueNode.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0B47F2D6-5247-40E5-BDE7-BE8359AD1421}|Actividad2\\Actividad2.csproj|C:\\Users\\maksc\\source\\repos\\Actividad2\\actividad2\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0B47F2D6-5247-40E5-BDE7-BE8359AD1421}|Actividad2\\Actividad2.csproj|solutionrelative:actividad2\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "ItemABB.cs",
+              "DocumentMoniker": "C:\\Users\\maksc\\source\\repos\\Actividad2\\Actividad2\\Logic\\ItemABB.cs",
+              "RelativeDocumentMoniker": "Actividad2\\Logic\\ItemABB.cs",
+              "ToolTip": "C:\\Users\\maksc\\source\\repos\\Actividad2\\Actividad2\\Logic\\ItemABB.cs",
+              "RelativeToolTip": "Actividad2\\Logic\\ItemABB.cs",
+              "ViewState": "AgIAADwAAAAAAAAAAAAkwF8AAAAoAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-09T19:17:04.161Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Item.cs",
+              "DocumentMoniker": "C:\\Users\\maksc\\source\\repos\\Actividad2\\Actividad2\\Logic\\Item.cs",
+              "RelativeDocumentMoniker": "Actividad2\\Logic\\Item.cs",
+              "ToolTip": "C:\\Users\\maksc\\source\\repos\\Actividad2\\Actividad2\\Logic\\Item.cs",
+              "RelativeToolTip": "Actividad2\\Logic\\Item.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAcAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-09T17:32:56.488Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "DialogueSession.cs",
+              "DocumentMoniker": "C:\\Users\\maksc\\source\\repos\\Actividad2\\Actividad2\\Logic\\DialogueSession.cs",
+              "RelativeDocumentMoniker": "Actividad2\\Logic\\DialogueSession.cs",
+              "ToolTip": "C:\\Users\\maksc\\source\\repos\\Actividad2\\Actividad2\\Logic\\DialogueSession.cs",
+              "RelativeToolTip": "Actividad2\\Logic\\DialogueSession.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAADIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-09T12:04:39.625Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "DialogMTree.cs",
+              "DocumentMoniker": "C:\\Users\\maksc\\source\\repos\\Actividad2\\Actividad2\\Logic\\DialogMTree.cs",
+              "RelativeDocumentMoniker": "Actividad2\\Logic\\DialogMTree.cs",
+              "ToolTip": "C:\\Users\\maksc\\source\\repos\\Actividad2\\Actividad2\\Logic\\DialogMTree.cs",
+              "RelativeToolTip": "Actividad2\\Logic\\DialogMTree.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAGwAAAAdAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-08T20:03:32.473Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "DialogueNode.cs",
+              "DocumentMoniker": "C:\\Users\\maksc\\source\\repos\\Actividad2\\Actividad2\\Logic\\DialogueNode.cs",
+              "RelativeDocumentMoniker": "Actividad2\\Logic\\DialogueNode.cs",
+              "ToolTip": "C:\\Users\\maksc\\source\\repos\\Actividad2\\Actividad2\\Logic\\DialogueNode.cs",
+              "RelativeToolTip": "Actividad2\\Logic\\DialogueNode.cs",
+              "ViewState": "AgIAAAgAAAAAAAAAAAAQwB4AAAAbAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-08T16:31:02.394Z",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\maksc\\source\\repos\\Actividad2\\Actividad2\\Program.cs",
+              "RelativeDocumentMoniker": "Actividad2\\Program.cs",
+              "ToolTip": "C:\\Users\\maksc\\source\\repos\\Actividad2\\Actividad2\\Program.cs",
+              "RelativeToolTip": "Actividad2\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABUAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-08T16:23:43.395Z",
+              "OwnerCaption": "%2"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "FloatingWindowState": {
+        "Id": "117551f9-82cd-4a22-b8ee-4dc8b6fa25e2",
+        "Display": 1,
+        "X": -663,
+        "Y": 365,
+        "Width": 2218,
+        "Height": 985,
+        "WindowState": 2
+      },
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 4,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Item.cs",
+              "DocumentMoniker": "C:\\Users\\maksc\\AppData\\Local\\Temp\\2dd7157d-7e01-43c9-865a-1a91069c54c7_AventuraMercader.zip.4c7\\AventuraMercader\\Logica\\Item.cs",
+              "RelativeDocumentMoniker": "..\\..\\..\\AppData\\Local\\Temp\\2dd7157d-7e01-43c9-865a-1a91069c54c7_AventuraMercader.zip.4c7\\AventuraMercader\\Logica\\Item.cs",
+              "ToolTip": "C:\\Users\\maksc\\AppData\\Local\\Temp\\2dd7157d-7e01-43c9-865a-1a91069c54c7_AventuraMercader.zip.4c7\\AventuraMercader\\Logica\\Item.cs",
+              "RelativeToolTip": "..\\..\\..\\AppData\\Local\\Temp\\2dd7157d-7e01-43c9-865a-1a91069c54c7_AventuraMercader.zip.4c7\\AventuraMercader\\Logica\\Item.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-09T17:32:43.342Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%3"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "DialogueSession.cs",
+              "DocumentMoniker": "C:\\Users\\maksc\\AppData\\Local\\Temp\\cb60b412-eb17-42f5-8123-41fc2bcd6b88_AventuraMercader.zip.b88\\AventuraMercader\\Logica\\DialogueSession.cs",
+              "RelativeDocumentMoniker": "..\\..\\..\\AppData\\Local\\Temp\\cb60b412-eb17-42f5-8123-41fc2bcd6b88_AventuraMercader.zip.b88\\AventuraMercader\\Logica\\DialogueSession.cs",
+              "ToolTip": "C:\\Users\\maksc\\AppData\\Local\\Temp\\cb60b412-eb17-42f5-8123-41fc2bcd6b88_AventuraMercader.zip.b88\\AventuraMercader\\Logica\\DialogueSession.cs [Solo lectura]",
+              "RelativeToolTip": "..\\..\\..\\AppData\\Local\\Temp\\cb60b412-eb17-42f5-8123-41fc2bcd6b88_AventuraMercader.zip.b88\\AventuraMercader\\Logica\\DialogueSession.cs [Solo lectura]",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACAAAAAjAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-09T12:00:23.972Z",
+              "EditorCaption": " [Solo lectura]",
+              "OwnerCaption": "%3"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "DialogueTree.cs",
+              "DocumentMoniker": "C:\\Users\\maksc\\AppData\\Local\\Temp\\a55dd7bd-8533-4ec3-a64b-a717c990ff0e_AventuraMercader.zip.f0e\\AventuraMercader\\Logica\\DialogueTree.cs",
+              "RelativeDocumentMoniker": "..\\..\\..\\AppData\\Local\\Temp\\a55dd7bd-8533-4ec3-a64b-a717c990ff0e_AventuraMercader.zip.f0e\\AventuraMercader\\Logica\\DialogueTree.cs",
+              "ToolTip": "C:\\Users\\maksc\\AppData\\Local\\Temp\\a55dd7bd-8533-4ec3-a64b-a717c990ff0e_AventuraMercader.zip.f0e\\AventuraMercader\\Logica\\DialogueTree.cs [Solo lectura]",
+              "RelativeToolTip": "..\\..\\..\\AppData\\Local\\Temp\\a55dd7bd-8533-4ec3-a64b-a717c990ff0e_AventuraMercader.zip.f0e\\AventuraMercader\\Logica\\DialogueTree.cs [Solo lectura]",
+              "ViewState": "AgIAAB4AAAAAAAAAAAAAAC0AAAAZAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-08T20:02:47.845Z",
+              "EditorCaption": " [Solo lectura]",
+              "OwnerCaption": "%3"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "DialogueNode.cs",
+              "DocumentMoniker": "C:\\Users\\maksc\\AppData\\Local\\Temp\\7580ff75-21d0-4c0a-96ab-b08ab8c339c9_AventuraMercader.zip.9c9\\AventuraMercader\\Logica\\DialogueNode.cs",
+              "RelativeDocumentMoniker": "..\\..\\..\\AppData\\Local\\Temp\\7580ff75-21d0-4c0a-96ab-b08ab8c339c9_AventuraMercader.zip.9c9\\AventuraMercader\\Logica\\DialogueNode.cs",
+              "ToolTip": "C:\\Users\\maksc\\AppData\\Local\\Temp\\7580ff75-21d0-4c0a-96ab-b08ab8c339c9_AventuraMercader.zip.9c9\\AventuraMercader\\Logica\\DialogueNode.cs [Solo lectura]",
+              "RelativeToolTip": "..\\..\\..\\AppData\\Local\\Temp\\7580ff75-21d0-4c0a-96ab-b08ab8c339c9_AventuraMercader.zip.9c9\\AventuraMercader\\Logica\\DialogueNode.cs [Solo lectura]",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-08T21:53:23.308Z",
+              "EditorCaption": " [Solo lectura]",
+              "OwnerCaption": "%3"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "ItemBst.cs",
+              "DocumentMoniker": "C:\\Users\\maksc\\AppData\\Local\\Temp\\30df712e-34bb-400c-9319-4678e03a72e6_AventuraMercader.zip.2e6\\AventuraMercader\\Logica\\ItemBst.cs",
+              "RelativeDocumentMoniker": "..\\..\\..\\AppData\\Local\\Temp\\30df712e-34bb-400c-9319-4678e03a72e6_AventuraMercader.zip.2e6\\AventuraMercader\\Logica\\ItemBst.cs",
+              "ToolTip": "C:\\Users\\maksc\\AppData\\Local\\Temp\\30df712e-34bb-400c-9319-4678e03a72e6_AventuraMercader.zip.2e6\\AventuraMercader\\Logica\\ItemBst.cs",
+              "RelativeToolTip": "..\\..\\..\\AppData\\Local\\Temp\\30df712e-34bb-400c-9319-4678e03a72e6_AventuraMercader.zip.2e6\\AventuraMercader\\Logica\\ItemBst.cs",
+              "ViewState": "AgIAACoAAAAAAAAAAAAAAEcAAAAeAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-09T19:17:26.696Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%3"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
